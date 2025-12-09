@@ -1,0 +1,3 @@
+C:/Users/lucia/OneDrive/Escritorio/pr2a_conan/pr2a_conan/cmake-build-debug/CMakeFiles/pr3a.dir
+C:/Users/lucia/OneDrive/Escritorio/pr2a_conan/pr2a_conan/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/lucia/OneDrive/Escritorio/pr2a_conan/pr2a_conan/cmake-build-debug/CMakeFiles/rebuild_cache.dir
